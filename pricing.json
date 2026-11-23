@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-16T04:22:54Z",
+  "last_updated": "2026-11-23T05:18:30Z",
   "schema_version": "2.0",
   "attribution": {
     "litellm": "https://github.com/BerriAI/litellm — MIT"
@@ -382,8 +382,8 @@
             "bedrock",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -423,8 +423,8 @@
             "bedrock",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -460,8 +460,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -501,8 +501,8 @@
             "bedrock",
             "bedrock_converse"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -537,8 +537,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -574,8 +574,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -611,8 +611,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -652,8 +652,8 @@
             "anthropic",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -855,8 +855,8 @@
             "anthropic",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -897,8 +897,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -1143,8 +1143,8 @@
             "anthropic",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -1185,8 +1185,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -1319,8 +1319,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1356,8 +1356,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1393,8 +1393,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1429,8 +1429,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1466,8 +1466,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1503,8 +1503,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1540,8 +1540,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1577,8 +1577,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1613,8 +1613,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1650,8 +1650,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1687,8 +1687,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1722,15 +1722,15 @@
             }
           ],
           "multilingual": true,
-          "is_deprecated": false,
+          "is_deprecated": true,
           "notes": "",
           "source": "litellm",
           "source_detail": [
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -1768,8 +1768,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1808,8 +1808,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -1880,8 +1880,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -1917,8 +1917,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -1951,15 +1951,15 @@
             }
           ],
           "multilingual": true,
-          "is_deprecated": false,
+          "is_deprecated": true,
           "notes": "",
           "source": "litellm",
           "source_detail": [
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2037,8 +2037,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2075,8 +2075,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -2112,8 +2112,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -2150,8 +2150,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -2191,8 +2191,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2228,8 +2228,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -2268,8 +2268,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2343,8 +2343,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -2422,8 +2422,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2505,8 +2505,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2571,8 +2571,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -2613,8 +2613,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2697,8 +2697,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2730,8 +2730,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -2764,8 +2764,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -2797,8 +2797,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2831,8 +2831,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -2864,8 +2864,41 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
+          "verified_source": "litellm"
+        },
+        {
+          "model_id": "gemini-4-neon",
+          "display_name": "gemini-4-neon",
+          "context_window_tokens": null,
+          "capabilities": [
+            "text_generation",
+            "document_processing",
+            "code_generation"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": 3.0,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": 15.0,
+            "cache_write_per_1m_tokens": null,
+            "cache_read_per_1m_tokens": 0.15,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "generate_content",
+              "path": "/v1beta/models/{model}:generateContent",
+              "notes": "Google native format"
+            }
+          ],
+          "multilingual": true,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "litellm",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3060,8 +3093,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3095,8 +3128,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3130,8 +3163,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3164,8 +3197,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3201,8 +3234,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3238,8 +3271,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3275,8 +3308,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -3384,8 +3417,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3421,8 +3454,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3458,8 +3491,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3495,8 +3528,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3529,8 +3562,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -3565,8 +3598,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3601,8 +3634,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -3886,8 +3919,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -4019,8 +4052,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4122,8 +4155,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -4165,10 +4198,7 @@
           "context_window_tokens": null,
           "capabilities": [
             "text_generation",
-            "translation",
-            "image_understanding",
             "code_generation",
-            "embedding",
             "function_calling"
           ],
           "pricing": {
@@ -4187,12 +4217,12 @@
               "notes": "OpenAI chat format"
             }
           ],
-          "multilingual": true,
+          "multilingual": false,
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4257,8 +4287,108 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
+          "verified_source": "litellm"
+        },
+        {
+          "model_id": "gpt-6.2",
+          "display_name": "gpt-6.2",
+          "context_window_tokens": null,
+          "capabilities": [
+            "text_generation",
+            "text_to_speech",
+            "code_generation",
+            "function_calling"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": null,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": null,
+            "cache_write_per_1m_tokens": null,
+            "cache_read_per_1m_tokens": null,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "chat_completions",
+              "path": "/v1/chat/completions",
+              "notes": "OpenAI chat format"
+            }
+          ],
+          "multilingual": false,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "scraper",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
+          "verified_source": "scraper"
+        },
+        {
+          "model_id": "gpt-6.2-astra",
+          "display_name": "gpt-6.2-astra",
+          "context_window_tokens": null,
+          "capabilities": [
+            "text_generation",
+            "code_generation",
+            "function_calling"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": 8.0,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": 40.0,
+            "cache_write_per_1m_tokens": 10.0,
+            "cache_read_per_1m_tokens": 0.4,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "chat_completions",
+              "path": "/v1/chat/completions",
+              "notes": "OpenAI chat format"
+            }
+          ],
+          "multilingual": false,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "litellm",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
+          "verified_source": "litellm"
+        },
+        {
+          "model_id": "gpt-6.2-sol",
+          "display_name": "gpt-6.2-sol",
+          "context_window_tokens": null,
+          "capabilities": [
+            "text_generation",
+            "code_generation",
+            "function_calling"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": 2.0,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": 10.0,
+            "cache_write_per_1m_tokens": 2.5,
+            "cache_read_per_1m_tokens": 0.1,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "chat_completions",
+              "path": "/v1/chat/completions",
+              "notes": "OpenAI chat format"
+            }
+          ],
+          "multilingual": false,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "litellm",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -4331,8 +4461,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4368,8 +4498,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4405,8 +4535,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4447,12 +4577,13 @@
           "verified_source": "scraper"
         },
         {
-          "model_id": "gpt-rosalind",
-          "display_name": "gpt-rosalind",
+          "model_id": "gpt-live-1.1",
+          "display_name": "gpt-live-1.1",
           "context_window_tokens": null,
           "capabilities": [
             "text_generation",
             "translation",
+            "transcription",
             "text_to_speech",
             "image_generation",
             "code_generation",
@@ -4478,8 +4609,45 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
+          "verified_source": "scraper"
+        },
+        {
+          "model_id": "gpt-rosalind",
+          "display_name": "gpt-rosalind",
+          "context_window_tokens": null,
+          "capabilities": [
+            "text_generation",
+            "translation",
+            "transcription",
+            "text_to_speech",
+            "image_generation",
+            "code_generation",
+            "function_calling"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": null,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": null,
+            "cache_write_per_1m_tokens": null,
+            "cache_read_per_1m_tokens": null,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "chat_completions",
+              "path": "/v1/chat/completions",
+              "notes": "OpenAI chat format"
+            }
+          ],
+          "multilingual": true,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "scraper",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4545,8 +4713,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -4580,8 +4748,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -4612,8 +4780,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4644,8 +4812,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4676,8 +4844,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4708,8 +4876,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -4777,8 +4945,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -4811,8 +4979,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -4845,8 +5013,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -4967,8 +5135,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -5000,8 +5168,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -5035,8 +5203,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -5070,8 +5238,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -5105,8 +5273,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -5140,8 +5308,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -5175,8 +5343,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         },
         {
@@ -5211,8 +5379,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "litellm"
         }
       ]
@@ -5259,8 +5427,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -5293,8 +5461,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -5325,8 +5493,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         },
         {
@@ -5360,8 +5528,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-11-16",
-          "last_verified_at": "2026-11-16T04:22:54Z",
+          "last_seen_run": "2026-11-23",
+          "last_verified_at": "2026-11-23T05:18:30Z",
           "verified_source": "scraper"
         }
       ]
