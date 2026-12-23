@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T03:40:42Z",
+  "last_updated": "2026-12-23T04:49:56Z",
   "schema_version": "2.0",
   "attribution": {
     "litellm": "https://github.com/BerriAI/litellm — MIT"
@@ -382,8 +382,8 @@
             "bedrock",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -423,8 +423,8 @@
             "bedrock",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -460,8 +460,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -501,8 +501,8 @@
             "bedrock",
             "bedrock_converse"
           ],
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -537,8 +537,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -574,8 +574,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -611,8 +611,134 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
+          "verified_source": "litellm"
+        },
+        {
+          "model_id": "claude-fable-5",
+          "display_name": "Claude Fable 5",
+          "context_window_tokens": 1000000,
+          "capabilities": [
+            "text_generation",
+            "translation",
+            "image_understanding",
+            "document_processing",
+            "code_generation",
+            "function_calling",
+            "structured_output"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": 10.0,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": 50.0,
+            "cache_write_per_1m_tokens": 12.5,
+            "cache_read_per_1m_tokens": 1.0,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "messages",
+              "path": "/v1/messages",
+              "notes": "Anthropic native format"
+            }
+          ],
+          "multilingual": true,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "litellm",
+          "source_detail": [
+            "anthropic",
+            "bedrock_converse",
+            "vertex_ai-anthropic_models"
+          ],
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
+          "verified_source": "litellm"
+        },
+        {
+          "model_id": "claude-fable-5-1",
+          "display_name": "Claude Fable 5.1",
+          "context_window_tokens": 1000000,
+          "capabilities": [
+            "text_generation",
+            "translation",
+            "image_understanding",
+            "document_processing",
+            "code_generation",
+            "function_calling",
+            "structured_output"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": 10.0,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": 50.0,
+            "cache_write_per_1m_tokens": 12.5,
+            "cache_read_per_1m_tokens": 0.25,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "messages",
+              "path": "/v1/messages",
+              "notes": "Anthropic native format"
+            }
+          ],
+          "multilingual": true,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "litellm",
+          "source_detail": [
+            "anthropic",
+            "bedrock_converse",
+            "vertex_ai-anthropic_models"
+          ],
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
+          "verified_source": "litellm"
+        },
+        {
+          "model_id": "claude-fable-5-2",
+          "display_name": "Claude Fable 5.2",
+          "context_window_tokens": 1000000,
+          "capabilities": [
+            "text_generation",
+            "translation",
+            "image_understanding",
+            "document_processing",
+            "code_generation",
+            "function_calling",
+            "structured_output"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": 8.0,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": 40.0,
+            "cache_write_per_1m_tokens": 10.0,
+            "cache_read_per_1m_tokens": 0.2,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "messages",
+              "path": "/v1/messages",
+              "notes": "Anthropic native format"
+            }
+          ],
+          "multilingual": true,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "litellm",
+          "source_detail": [
+            "anthropic",
+            "bedrock_converse",
+            "vertex_ai-anthropic_models"
+          ],
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -652,8 +778,8 @@
             "anthropic",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -779,8 +905,8 @@
         },
         {
           "model_id": "claude-haiku-5-5",
-          "display_name": "claude-haiku-5-5",
-          "context_window_tokens": null,
+          "display_name": "Claude Haiku 5.5",
+          "context_window_tokens": 1000000,
           "capabilities": [
             "text_generation",
             "translation",
@@ -814,8 +940,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-02",
-          "last_verified_at": "2026-11-02T03:56:21Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -855,14 +981,14 @@
             "anthropic",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
           "model_id": "claude-opus-4-6",
           "display_name": "Claude Opus 4.6",
-          "context_window_tokens": 200000,
+          "context_window_tokens": 1000000,
           "capabilities": [
             "text_generation",
             "translation",
@@ -897,8 +1023,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -940,8 +1066,8 @@
         },
         {
           "model_id": "claude-opus-4-7",
-          "display_name": "claude-opus-4-7",
-          "context_window_tokens": null,
+          "display_name": "Claude Opus 4.7",
+          "context_window_tokens": 1000000,
           "capabilities": [
             "text_generation",
             "translation",
@@ -976,14 +1102,14 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-05-25",
-          "last_verified_at": null,
-          "verified_source": null
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
+          "verified_source": "litellm"
         },
         {
           "model_id": "claude-opus-4-8",
-          "display_name": "claude-opus-4-8",
-          "context_window_tokens": null,
+          "display_name": "Claude Opus 4.8",
+          "context_window_tokens": 1000000,
           "capabilities": [
             "text_generation",
             "translation",
@@ -1018,14 +1144,14 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-07-20",
-          "last_verified_at": "2026-07-20T02:58:13Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
           "model_id": "claude-opus-5",
-          "display_name": "claude-opus-5",
-          "context_window_tokens": null,
+          "display_name": "Claude Opus 5",
+          "context_window_tokens": 1000000,
           "capabilities": [
             "text_generation",
             "translation",
@@ -1060,14 +1186,14 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-09-21",
-          "last_verified_at": "2026-09-21T02:54:19Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
           "model_id": "claude-opus-5-5",
-          "display_name": "claude-opus-5-5",
-          "context_window_tokens": null,
+          "display_name": "Claude Opus 5.5",
+          "context_window_tokens": 1000000,
           "capabilities": [
             "text_generation",
             "translation",
@@ -1102,8 +1228,50 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-02",
-          "last_verified_at": "2026-11-02T03:56:21Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
+          "verified_source": "litellm"
+        },
+        {
+          "model_id": "claude-opus-5-6",
+          "display_name": "Claude Opus 5.6",
+          "context_window_tokens": 1000000,
+          "capabilities": [
+            "text_generation",
+            "translation",
+            "image_understanding",
+            "document_processing",
+            "code_generation",
+            "function_calling",
+            "structured_output"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": 4.0,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": 20.0,
+            "cache_write_per_1m_tokens": 5.0,
+            "cache_read_per_1m_tokens": 0.2,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "messages",
+              "path": "/v1/messages",
+              "notes": "Anthropic native format"
+            }
+          ],
+          "multilingual": true,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "litellm",
+          "source_detail": [
+            "anthropic",
+            "bedrock_converse",
+            "vertex_ai-anthropic_models"
+          ],
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
@@ -1143,14 +1311,14 @@
             "anthropic",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
           "model_id": "claude-sonnet-4-6",
           "display_name": "Claude Sonnet 4.6",
-          "context_window_tokens": 200000,
+          "context_window_tokens": 1000000,
           "capabilities": [
             "text_generation",
             "translation",
@@ -1185,14 +1353,14 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-21",
-          "last_verified_at": "2026-12-21T03:40:42Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
           "model_id": "claude-sonnet-5",
-          "display_name": "claude-sonnet-5",
-          "context_window_tokens": null,
+          "display_name": "Claude Sonnet 5",
+          "context_window_tokens": 1000000,
           "capabilities": [
             "text_generation",
             "translation",
@@ -1227,14 +1395,14 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-09-28",
-          "last_verified_at": "2026-09-28T03:08:26Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         },
         {
           "model_id": "claude-sonnet-5-5",
-          "display_name": "claude-sonnet-5-5",
-          "context_window_tokens": null,
+          "display_name": "Claude Sonnet 5.5",
+          "context_window_tokens": 1000000,
           "capabilities": [
             "text_generation",
             "translation",
@@ -1269,8 +1437,50 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-11-02",
-          "last_verified_at": "2026-11-02T03:56:21Z",
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
+          "verified_source": "litellm"
+        },
+        {
+          "model_id": "claude-sonnet-5-6",
+          "display_name": "Claude Sonnet 5.6",
+          "context_window_tokens": 1000000,
+          "capabilities": [
+            "text_generation",
+            "translation",
+            "image_understanding",
+            "document_processing",
+            "code_generation",
+            "function_calling",
+            "structured_output"
+          ],
+          "pricing": {
+            "currency": "USD",
+            "input_per_1m_tokens": 2.0,
+            "input_per_1m_tokens_above_200k": null,
+            "output_per_1m_tokens": 10.0,
+            "cache_write_per_1m_tokens": 2.5,
+            "cache_read_per_1m_tokens": 0.1,
+            "notes": ""
+          },
+          "api_endpoints": [
+            {
+              "endpoint_type": "messages",
+              "path": "/v1/messages",
+              "notes": "Anthropic native format"
+            }
+          ],
+          "multilingual": true,
+          "is_deprecated": false,
+          "notes": "",
+          "source": "litellm",
+          "source_detail": [
+            "anthropic",
+            "bedrock_converse",
+            "vertex_ai-anthropic_models"
+          ],
+          "last_seen_run": "2026-12-23",
+          "last_verified_at": "2026-12-23T04:49:56Z",
           "verified_source": "litellm"
         }
       ]
