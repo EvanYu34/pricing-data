@@ -25,6 +25,10 @@ logger = logging.getLogger(__name__)
 
 PRICING_URL = "https://www.anthropic.com/pricing"
 MODELS_URL = "https://docs.anthropic.com/en/docs/about-claude/models/overview"
+# 官方文档的 Markdown 版 (网页地址后面加 .md): 表格是纯文本, 网页改版也不受影响。
+# 新型号发布当天这里就有价格; litellm 常要晚几天, 而没价格的型号下游的下拉里不显示。
+PRICING_MD_URL = "https://platform.claude.com/docs/en/about-claude/pricing.md"
+MODELS_MD_URL = "https://platform.claude.com/docs/en/about-claude/models/overview.md"
 
 PROVIDER_INFO: Dict[str, Any] = {
     "name": "Anthropic",
@@ -76,6 +80,38 @@ def _normalize_model_id(raw_name: str) -> str:
     return re.sub(r"\s+", "-", lower)
 
 
+# 「Claude <档位> 5.6」→ claude-<档位>-5-6。4.5 起官方 id 都是这个写法; 更早的 (claude-opus-4) 不是, 不从名字推。
+_MD_NAME_RE = re.compile(r"^\[?Claude ([A-Z][a-z]+) (\d+)(?:\.(\d+))?(?![\d.])")
+_API_ID_RE = re.compile(r"^claude-[a-z0-9]+(?:-[a-z0-9]+)*$")
+
+
+def _md_tables(text: str) -> List[List[List[str]]]:
+    """Markdown 里的表格 → [[格子…]…], 第一行是表头。"""
+    tables: List[List[List[str]]] = []
+    cur: List[List[str]] = []
+    for line in (text or "").splitlines() + [""]:
+        line = line.strip()
+        if line.startswith("|") and line.endswith("|") and len(line) > 1:
+            cells = [c.strip() for c in line[1:-1].split("|")]
+            if not all(re.fullmatch(r":?-+:?", c) for c in cells):
+                cur.append(cells)
+        elif cur:
+            tables.append(cur)
+            cur = []
+    return tables
+
+
+def _md_model_id(cell: str) -> Optional[str]:
+    """价格表 / 型号表第一格 → API id; 已退役的、限量开放的、认不出的 → None。"""
+    m = _MD_NAME_RE.match(cell)
+    if not m or re.search(r"retired|limited availability", cell, re.IGNORECASE):
+        return None
+    tier, major, minor = m.groups()
+    if (int(major), int(minor or 0)) < (4, 5):
+        return None
+    return f"claude-{tier.lower()}-{major}" + (f"-{minor}" if minor else "")
+
+
 class ClaudeScraper(BaseScraper):
     """Scraper for Anthropic / Claude platform."""
 
@@ -88,6 +124,12 @@ class ClaudeScraper(BaseScraper):
         Parse the Anthropic pricing page and return per-model pricing data.
         Returns {} on total failure (caller will use fallback data).
         """
+        pricing = self._parse_pricing_md(self._fetch_requests(PRICING_MD_URL) or "")
+        if pricing:
+            logger.info("Claude: parsed pricing for %d models (docs markdown)", len(pricing))
+            return pricing
+        logger.warning("Claude: no pricing in docs markdown; trying the marketing page")
+
         # TODO: The Anthropic pricing page may require JS rendering if they add
         #       dynamic content.  Currently the page renders well with requests.
         html = self.fetch(PRICING_URL)
@@ -113,6 +155,50 @@ class ClaudeScraper(BaseScraper):
 
         logger.info("Claude: parsed pricing for %d models", len(pricing))
         return pricing
+
+    def _parse_pricing_md(self, text: str) -> Dict[str, Dict[str, Any]]:
+        """官方价格表 (Model | Base input | 5m cache writes | 1h … | Cache hits | Output) → 每个型号的价格。
+        只认五列齐全的那张 (批量折扣 / 快速模式的表没有缓存价); 同一型号分段计价时取第一行 (基础价)。"""
+        pricing: Dict[str, Dict[str, Any]] = {}
+        for table in _md_tables(text):
+            headers = [h.lower() for h in table[0]]
+            col_input = self._find_col(headers, ["base input"])
+            col_output = self._find_col(headers, ["output"])
+            col_cw = self._find_col(headers, ["5m cache write"])
+            col_cr = self._find_col(headers, ["cache hit", "cache read"])
+            if None in (col_input, col_output, col_cw, col_cr):
+                continue
+            for row in table[1:]:
+                model_id = _md_model_id(row[0])
+                if not model_id or model_id in pricing or len(row) != len(headers):
+                    continue
+                p = self._make_empty_pricing()
+                p["input_per_1m_tokens"] = self._extract_usd_price(row[col_input])
+                p["output_per_1m_tokens"] = self._extract_usd_price(row[col_output])
+                p["cache_write_per_1m_tokens"] = self._extract_usd_price(row[col_cw])
+                p["cache_read_per_1m_tokens"] = self._extract_usd_price(row[col_cr])
+                if p["input_per_1m_tokens"] and p["output_per_1m_tokens"]:
+                    pricing[model_id] = p
+        return pricing
+
+    def _parse_models_md(self, text: str) -> Dict[str, Dict[str, Any]]:
+        """官方型号表 (Model | … Context window | …) → {id: 显示名 + 上下文长度}。"""
+        models: Dict[str, Dict[str, Any]] = {}
+        for table in _md_tables(text):
+            headers = [h.lower() for h in table[0]]
+            col_ctx = self._find_col(headers, ["context window"])
+            if headers[0] != "model" or col_ctx is None:
+                continue
+            for row in table[1:]:
+                model_id = _md_model_id(row[0])
+                if not model_id or len(row) != len(headers):
+                    continue
+                models[model_id] = {
+                    "display_name": re.match(r"\[?(Claude [A-Za-z]+ [\d.]+)", row[0]).group(1),
+                    "context_window_tokens": self._parse_context_window(row[col_ctx]),
+                    "is_deprecated": False,
+                }
+        return models
 
     def _parse_pricing_tables(self, soup: BeautifulSoup) -> Dict[str, Dict[str, Any]]:
         """
@@ -249,18 +335,19 @@ class ClaudeScraper(BaseScraper):
         1. 解析表格（结构化数据，含 context_window）
         2. 正则扫描 <code>/<pre>/<td> 标签中的 claude-* ID（自动发现新模型）
         """
+        md_models = self._parse_models_md(self._fetch_requests(MODELS_MD_URL) or "")
         html = self.fetch(MODELS_URL)
         if not html:
             logger.error("Claude: failed to fetch models page")
-            return {}
+            return md_models
 
         soup = BeautifulSoup(html, "lxml")
-        models: Dict[str, Dict[str, Any]] = {}
+        models: Dict[str, Dict[str, Any]] = dict(md_models)
 
         # 策略 1：表格解析
         for table in soup.find_all("table"):
-            result = self._parse_models_table(table)
-            models.update(result)
+            for mid, info in self._parse_models_table(table).items():
+                models.setdefault(mid, info)
 
         # 策略 2：自动发现 —— 从代码块/表格中提取 claude-* 形式的模型 ID
         # 覆盖文档改版导致表格解析失败、或 Anthropic 新增模型但尚未更新 fallback 的情况
@@ -338,8 +425,8 @@ class ClaudeScraper(BaseScraper):
 
             # Clean up: strip any whitespace or inline code markers
             model_id = re.sub(r"[`\s]+", "", model_id)
-            if not model_id:
-                continue
+            if not _API_ID_RE.match(model_id):
+                continue  # 横过来的对比表里, 这一列是「200K tokens」「Fastest」这种字, 不是型号
 
             context_window = self._parse_context_window(context_raw) if context_raw else None
             is_deprecated = bool(

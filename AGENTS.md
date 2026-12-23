@@ -49,7 +49,7 @@ FORCE_COMMIT=true python main.py
 
 - `main.py` — 编排：litellm fetch → scrapers → field-level merge → audit → 门控写入
 - `scrapers/litellm_source.py` — litellm 目录拉取与规范化
-- `scrapers/{claude,gemini,openai}_scraper.py` — 各家定价页面抓取（兜底用）
+- `scrapers/{claude,gemini,openai}_scraper.py` — 各家定价页面抓取（兜底用）；Claude 先读官方文档的 Markdown 版（`….md`：型号 + 价格 + 上下文），新型号发布当天就有，读不到才抓网页
 - `scrapers/capabilities_fallback.py` — 硬编码能力/上下文窗口/endpoint 数据
 - `scripts/audit_pricing.py` — 审计：覆盖率、上游 fetch 状态、价格交叉验证（>5% 分歧报警）
 - `utils/json_merger.py` — 字段级合并，保留旧字段不被空值覆盖
