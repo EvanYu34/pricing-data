@@ -2,7 +2,7 @@
 
 Automatically maintained JSON database of Claude / Gemini / OpenAI model pricing, capabilities, and API endpoint information.
 
-A GitHub Actions workflow runs every Monday at UTC 00:00 and commits any changes to `pricing.json`.  Desktop clients can fetch the latest data with a single HTTP GET — no API key required.
+A GitHub Actions workflow runs every day at UTC 20:23 and commits any changes to `pricing.json`.  Desktop clients can fetch the latest data with a single HTTP GET — no API key required.
 
 ---
 
@@ -154,7 +154,7 @@ USE_PLAYWRIGHT=1 python main.py
 pricing-data/
 ├── .github/
 │   └── workflows/
-│       └── update_pricing.yml     # GitHub Actions — weekly auto-update
+│       └── update_pricing.yml     # GitHub Actions — daily auto-update
 ├── scrapers/
 │   ├── __init__.py
 │   ├── base_scraper.py            # Abstract base with fetch helpers

@@ -2,8 +2,8 @@ name: Update AI Pricing Data
 
 on:
   schedule:
-    # 每周一 UTC 00:00 运行
-    - cron: "0 0 * * 1"
+    # 每天 UTC 20:23 (日本时间早上 5:23) 运行: 美国白天发布的新型号当天就能进来; 不用整点, GitHub 整点排队最久
+    - cron: "23 20 * * *"
   # 支持手动触发，含 force_commit 应急参数
   workflow_dispatch:
     inputs:
