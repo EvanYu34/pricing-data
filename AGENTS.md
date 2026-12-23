@@ -5,7 +5,7 @@
 
 ## 一句话
 
-每周自动抓取 Claude / Gemini / OpenAI 模型定价 + 能力，合并写入 `pricing.json`，供下游客户端通过 `raw.githubusercontent.com` HTTP 拉取。
+每天自动抓取 Claude / Gemini / OpenAI 模型定价 + 能力，合并写入 `pricing.json`，供下游客户端通过 `raw.githubusercontent.com` HTTP 拉取。
 
 ## 技术栈
 
@@ -13,7 +13,7 @@
 - 抓取：`requests` + `beautifulsoup4` + `lxml`；动态页用 `playwright` (chromium)
 - 主数据源：[litellm 模型目录](https://github.com/BerriAI/litellm)（便宜、覆盖广）
 - 抓取作为兜底（覆盖率不够时 fallback 到 `scrapers/capabilities_fallback.py` 硬编码值）
-- 部署：纯数据 repo，无服务器；GitHub Actions 周更 → 客户端 HTTP 拉取
+- 部署：纯数据 repo，无服务器；GitHub Actions 日更 → 客户端 HTTP 拉取
 
 ## 常用命令
 
@@ -54,7 +54,7 @@ FORCE_COMMIT=true python main.py
 - `scripts/audit_pricing.py` — 审计：覆盖率、上游 fetch 状态、价格交叉验证（>5% 分歧报警）
 - `utils/json_merger.py` — 字段级合并，保留旧字段不被空值覆盖
 - `pricing.json` — 输出产物，**这是用户实际消费的文件**
-- `.github/workflows/update_pricing.yml` — 每周一 UTC 00:00 自动跑
+- `.github/workflows/update_pricing.yml` — 每天 UTC 20:23 (日本时间 5:23, GitHub 常会晚几小时) 自动跑 (用户 2026-12-23 定的, 以前每周一)。不调用任何 AI、不用 API key；每次都会改时间戳，所以每天有一条提交
 - `.github/workflows/drift_check.yml` — 每日 UTC 03:00 DRY_RUN 巡检，失败时去重开 issue
 
 ## 已知约束 / 坑
@@ -77,7 +77,7 @@ FORCE_COMMIT=true python main.py
   ```
   https://raw.githubusercontent.com/EvanYu34/pricing-data/main/pricing.json
   ```
-- 周更由 `update_pricing.yml` 自动完成；不需要人工 release。
+- 日更由 `update_pricing.yml` 自动完成；不需要人工 release。
 
 ## 项目特定信任分级
 
@@ -108,4 +108,4 @@ FORCE_COMMIT=true python main.py
 每次 PR body 里我会附 `/review` 自检结论。对这个项目特别要看的点：
 - pricing.json 的 schema 是否真的改了（用 `git diff main -- pricing.json | head -50` 看）
 - 新加的 scraper / parser 是否有覆盖测试
-- CI workflow 改动是否会影响周更稳定性
+- CI workflow 改动是否会影响日更稳定性

@@ -141,7 +141,7 @@ def _overlay_litellm_prices(
     return count
 
 
-# litellm 标的下线日期前这么多天就标 is_deprecated: 周更一周一次, 提前两个周期 (周一跑, 晚一次也赶得上),
+# litellm 标的下线日期前这么多天就标 is_deprecated: 提前两周 (更新每天跑, 失败几次也赶得上),
 # 下游 (AI 选择器) 在厂商真正关掉之前就不列了
 DEPRECATION_LEAD_DAYS = 14
 
