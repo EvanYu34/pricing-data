@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T00:23:51Z",
+  "last_updated": "2026-12-26T00:15:00Z",
   "schema_version": "2.0",
   "attribution": {
     "litellm": "https://github.com/BerriAI/litellm — MIT"
@@ -382,8 +382,8 @@
             "bedrock",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -423,8 +423,8 @@
             "bedrock",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -460,8 +460,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -501,8 +501,8 @@
             "bedrock",
             "bedrock_converse"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -537,8 +537,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -574,8 +574,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -611,8 +611,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -653,8 +653,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -695,8 +695,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -737,8 +737,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -778,8 +778,8 @@
             "anthropic",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -940,8 +940,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -981,8 +981,8 @@
             "anthropic",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1023,8 +1023,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1102,8 +1102,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1144,8 +1144,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1186,8 +1186,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1228,8 +1228,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1270,8 +1270,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1311,8 +1311,8 @@
             "anthropic",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1353,8 +1353,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1395,8 +1395,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1437,8 +1437,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1480,8 +1480,8 @@
             "bedrock_converse",
             "vertex_ai-anthropic_models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         }
       ]
@@ -1530,8 +1530,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1567,8 +1567,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1604,8 +1604,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1640,8 +1640,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1677,8 +1677,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1714,8 +1714,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1751,8 +1751,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1788,8 +1788,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1824,8 +1824,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1861,8 +1861,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1898,8 +1898,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -1941,8 +1941,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -1980,8 +1980,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -2020,8 +2020,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2092,8 +2092,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -2129,8 +2129,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2171,8 +2171,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2250,8 +2250,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2289,8 +2289,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -2326,8 +2326,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -2365,8 +2365,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -2406,8 +2406,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2444,8 +2444,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -2484,8 +2484,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2559,8 +2559,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -2638,8 +2638,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2721,8 +2721,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2787,8 +2787,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -2830,8 +2830,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2914,8 +2914,8 @@
             "gemini",
             "vertex_ai-language-models"
           ],
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -2947,8 +2947,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -2981,8 +2981,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -3013,8 +3013,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3047,8 +3047,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3079,8 +3079,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3113,8 +3113,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -3147,8 +3147,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -3180,8 +3180,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3376,8 +3376,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3411,8 +3411,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3446,8 +3446,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3480,8 +3480,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3517,8 +3517,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3554,8 +3554,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3591,8 +3591,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -3700,8 +3700,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3737,8 +3737,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3774,8 +3774,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3811,8 +3811,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3845,8 +3845,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -3881,8 +3881,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -3917,8 +3917,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -4202,8 +4202,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -4335,8 +4335,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -4438,8 +4438,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -4504,8 +4504,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -4570,8 +4570,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -4605,8 +4605,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -4671,8 +4671,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -4705,8 +4705,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -4738,8 +4738,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -4812,8 +4812,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -4849,8 +4849,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -4886,8 +4886,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -4997,8 +4997,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -5034,8 +5034,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "scraper",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -5101,8 +5101,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5136,8 +5136,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5168,8 +5168,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -5200,8 +5200,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -5232,8 +5232,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -5264,8 +5264,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -5333,8 +5333,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5367,8 +5367,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5401,8 +5401,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5523,8 +5523,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5556,8 +5556,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5591,8 +5591,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5626,8 +5626,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5661,8 +5661,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5696,8 +5696,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5731,8 +5731,8 @@
           "is_deprecated": true,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         },
         {
@@ -5767,8 +5767,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "litellm",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "litellm"
         }
       ]
@@ -5815,8 +5815,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -5849,8 +5849,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -5881,8 +5881,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         },
         {
@@ -5916,8 +5916,8 @@
           "is_deprecated": false,
           "notes": "",
           "source": "stale",
-          "last_seen_run": "2026-12-25",
-          "last_verified_at": "2026-12-25T00:23:51Z",
+          "last_seen_run": "2026-12-26",
+          "last_verified_at": "2026-12-26T00:15:00Z",
           "verified_source": "scraper"
         }
       ]
